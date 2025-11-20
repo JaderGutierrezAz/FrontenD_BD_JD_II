@@ -1,0 +1,78 @@
+<div class="card p-6 w-full md:w-1/2 mx-auto shadow-xl rounded-lg bg-white">
+  <h2 class="text-2xl font-bold mb-6 text-gray-800 border-b pb-2">Registrar Estudiante</h2>
+
+  <form [formGroup]="form" (ngSubmit)="submit()">
+
+    <div class="mb-4 flex items-center">
+      <div class="w-1/4 min-w-[100px] pr-4">
+        <label class="block text-gray-700 font-semibold text-right">Nombre:</label>
+      </div>
+      <div class="flex-grow">
+        <input 
+          pInputText 
+          formControlName="name" 
+          class="w-full !p-3 !border !rounded-lg border-gray-400 focus:!border-blue-500 focus:!ring-1 focus:!ring-blue-500" 
+        />
+      </div>
+    </div>
+
+    <div class="mb-4 flex items-center">
+      <div class="w-1/4 min-w-[100px] pr-4">
+        <label class="block text-gray-700 font-semibold text-right">Grado:</label>
+      </div>
+      <div class="flex-grow">
+        <input 
+          pInputText 
+          formControlName="grade" 
+          class="w-full !p-3 !border !rounded-lg border-gray-400 focus:!border-blue-500 focus:!ring-1 focus:!ring-blue-500" 
+        />
+      </div>
+    </div>
+    
+    <div class="mb-4 flex items-center">
+      <div class="w-1/4 min-w-[100px] pr-4">
+        <label class="block text-gray-700 font-semibold text-right">Dirección:</label>
+      </div>
+      <div class="flex-grow">
+        <input 
+          pInputText 
+          formControlName="address" 
+          class="w-full !p-3 !border !rounded-lg border-gray-400 focus:!border-blue-500 focus:!ring-1 focus:!ring-blue-500" 
+        />
+      </div>
+    </div>
+    <div class="mb-6 flex items-center">
+      <div class="w-1/4 min-w-[100px] pr-4">
+        <label class="block text-gray-700 font-semibold text-right">Acudiente:</label>
+      </div>
+      <div class="flex-grow">
+        <select 
+          class="w-full !p-3 !border !rounded-lg bg-white text-gray-700 appearance-none border-gray-400 focus:!border-blue-500 focus:!ring-1 focus:!ring-blue-500" 
+          formControlName="guardian_id"
+        >
+          <option [ngValue]="null" disabled selected>-- Seleccione --</option>
+          <option *ngFor="let g of guardians" [value]="g.id">
+            {{ g.name }}{{ g.relationship ? ' (' + g.relationship + ')' : '' }}
+          </option>
+        </select>
+      </div>
+    </div>
+    <br>
+    <div class="flex justify-end gap-4 mt-6 border-t pt-4">
+      <button 
+        pButton 
+        type="button" 
+        label="Cancelar" 
+        class="p-button-secondary !bg-gray-600 hover:!bg-gray-700 text-white font-bold py-2 px-4 rounded transition duration-300" 
+        (click)="cancelar()"
+      ></button>
+      <button 
+        pButton 
+        type="submit" 
+        label="Guardar" 
+        class="p-button-primary !bg-blue-500 hover:!bg-blue-600 text-white font-bold py-2 px-4 rounded transition duration-300" 
+        [disabled]="form.invalid"
+      ></button>
+    </div>
+  </form>
+</div>

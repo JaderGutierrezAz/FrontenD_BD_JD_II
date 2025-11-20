@@ -1,0 +1,15 @@
+input.p-inputtext,
+.p-inputtext.w-full,
+input.p-inputtext.w-full {
+  padding: 12px !important;
+  border-radius: 8px !important;
+  border-width: 2px !important;
+  border-color: #9ca3af !important;
+}
+input.p-inputtext:focus,
+.p-inputtext.w-full:focus,
+input.p-inputtext.w-full:focus {
+  border-color: #3b82f6 !important;
+  box-shadow: 0 0 0 1px #3b82f6 !important;
+}
+

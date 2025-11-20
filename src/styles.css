@@ -1,0 +1,95 @@
+/* Forzar apariencia clara global */
+:root {
+  /* superficies */
+  --surface-0: #ffffff;
+  --surface-50: #f9fafb;
+  --surface-100: #f3f4f6;
+  --surface-200: #e5e7eb;
+  --surface-300: #d1d5db;
+
+  /* texto */
+  --text-color: #0f172a;
+  --text-secondary: #334155;
+
+  /* bordes / separadores */
+  --border-color: #e6e6e6;
+
+  /* acciones / primarios */
+  --primary-color: #0b74de;
+  --primary-contrast: #ffffff;
+}
+
+/* Forzar fondo y color de texto global */
+html, body, app-root {
+  background: var(--surface-0) !important;
+  color: var(--text-color) !important;
+}
+
+/* Forzar fondo de las tarjetas y paneles de PrimeNG */
+.p-panel, .p-card, .p-datatable, .p-table, .p-sidebar, .p-dialog, .p-menubar {
+  background: var(--surface-0) !important;
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Forzar encabezados y títulos */
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-color) !important;
+}
+
+/* Botones primarios */
+.p-button.p-button-primary {
+  background-color: var(--primary-color) !important;
+  color: var(--primary-contrast) !important;
+  border-color: var(--primary-color) !important;
+}
+
+/* Tablas: cabeceras y filas */
+.p-datatable-thead > tr > th {
+  background: var(--surface-100) !important;
+  color: var(--text-color) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.p-datatable-tbody > tr > td {
+  background: var(--surface-0) !important;
+  color: var(--text-secondary) !important;
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+/* Sobrescribir overlays (sidebar, dialog) */
+.p-overlaypanel, .p-sidebar, .p-dialog {
+  background: var(--surface-0) !important;
+  color: var(--text-color) !important;
+  border-color: var(--border-color) !important;
+}
+
+/* Ajustes para input/textareas */
+.p-inputtext, input, textarea {
+  background: #fff !important;
+  color: var(--text-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+
+/* Esto sobrescribe la fuente de todo el cuerpo del documento */
+body {
+  font-family: 'Roboto', sans-serif !important;
+}
+
+/* Al final de styles.css */
+input.p-inputtext.w-full,
+.p-inputtext.w-full {
+    padding: 12px !important;
+    border-radius: 8px !important;
+    border-width: 2px !important;
+    border-color: #9ca3af !important;
+    background: #fff !important;
+    color: var(--text-color) !important;
+    border-style: solid !important;
+}
+
+input.p-inputtext.w-full:focus,
+.p-inputtext.w-full:focus {
+    border-color: #3b82f6 !important;
+    box-shadow: 0 0 0 1px #3b82f6 !important;
+}

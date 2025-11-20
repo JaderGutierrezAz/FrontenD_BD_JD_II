@@ -1,0 +1,66 @@
+<div class="max-w-3xl mx-auto p-6">
+  <div class="bg-white rounded-lg shadow-lg p-8">
+
+    <h2 class="text-2xl font-bold mb-6">Registrar Nuevo Incidente</h2>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label>Fecha:</label><br>
+          <input type="date" pInputText formControlName="date" class="w-full" />
+        </div>
+        <br>
+        <div>
+          <label>Hora:</label><br>
+          <input type="time" pInputText formControlName="hour" class="w-full" />
+        </div>
+        <br>
+        <div>
+          <label>Severidad:</label><br>
+          <p-select 
+            [options]="severities"
+            optionLabel="label"
+            optionValue="value"
+            formControlName="severity"
+            placeholder="Seleccione la severidad"
+            class="w-full">
+          </p-select>
+        </div>
+        <br>
+        <div>
+          <label>Bus:</label><br>
+          <p-select 
+            [options]="buses"
+            optionLabel="label"
+            optionValue="value"
+            formControlName="bus_id"
+            placeholder="Seleccione un bus"
+            class="w-full">
+          </p-select>
+        </div>
+      </div>
+      <br>
+      <div class="flex justify-end mt-6 gap-4">
+        <button
+          pButton
+          type="button"
+          label="Cancelar"
+          icon="pi pi-times"
+          class="p-button-secondary"
+          (click)="cancel()">
+        </button>
+        <button
+          pButton
+          type="submit"
+          label="Guardar"
+          icon="pi pi-save">
+        </button>
+      </div>
+
+    </form>
+
+  </div>
+</div>
+
+<p-toast></p-toast>
+

@@ -1,0 +1,15 @@
+/* Esto asegura que todos los campos con la clase w-full tengan estos estilos */
+/* La clase .p-inputtext es usada por PrimeNG */
+.p-inputtext.w-full {
+    padding: 12px !important; /* Más padding para que sea más grande */
+    border-radius: 8px !important; /* Esquinas redondeadas */
+    border-width: 2px !important; /* Borde más notorio */
+    border-color: #9ca3af !important; /* Un gris más claro */
+}
+
+/* Estilo al enfocar (focus) */
+.p-inputtext.w-full:focus {
+    border-color: #3b82f6 !important; /* Azul de Tailwind */
+    box-shadow: 0 0 0 1px #3b82f6 !important; /* Ring/Sombra de enfoque */
+}
+

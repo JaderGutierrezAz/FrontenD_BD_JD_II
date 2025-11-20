@@ -1,0 +1,22 @@
+.home-container {
+  width: 100%;
+  padding: 40px 0;          /* espacio desde arriba */
+  display: flex;
+  justify-content: center;  /* centrado horizontal */
+}
+
+.home-box {
+  padding: 40px 60px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+}
+
+.home-box h1 {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+  margin: 0;
+}
+

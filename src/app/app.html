@@ -1,0 +1,26 @@
+<main class="min-h-screen flex flex-col bg-gray-100">
+
+  <!-- HEADER CENTRADO -->
+  <header class="h-16 bg-white shadow flex items-center justify-center">
+    <app-header></app-header>
+  </header>
+
+  <!-- BODY: ASIDE IZQUIERDA + CONTENIDO A LA DERECHA -->
+  <div class="flex flex-1">
+
+    <aside class="w-64 bg-white border-r shadow">
+      <app-aside></app-aside>
+    </aside>
+
+    <section class="flex-1 p-8 bg-gray-50">
+      <router-outlet></router-outlet>
+    </section>
+
+  </div>
+
+  <!-- FOOTER CENTRADO -->
+  <footer class="h-16 bg-white shadow flex items-center justify-center">
+    <app-footer></app-footer>
+  </footer>
+
+</main>

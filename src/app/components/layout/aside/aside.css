@@ -1,0 +1,44 @@
+/* Contenedor principal del menú */
+.aside-container {
+  padding: 0.5rem;
+  background: #ffffff !important;       /* fondo claro */
+  border-right: 1px solid #e5e7eb;      /* línea suave */
+  height: 100%;
+}
+
+/* Estilos del panel menu */
+.p-panelmenu .p-panelmenu-header {
+  background: #f3f4f6 !important;       /* gris claro */
+  color: #111827 !important;            /* gris oscuro */
+  border: none !important;
+}
+
+.p-panelmenu .p-panelmenu-header:hover {
+  background: #e5e7eb !important;
+}
+
+.p-panelmenu .p-menuitem-link {
+  background: #ffffff !important;
+  color: #374151 !important;            /* gris elegante */
+  border-radius: 4px;
+}
+
+.p-menuitem-link:hover {
+  background: #edf2f7 !important;
+  color: #1f2937 !important;
+}
+
+/* Íconos */
+.p-panelmenu-icon,
+.p-menuitem-icon {
+  color: #2563eb !important;            /* azul suave */
+}
+
+/* Items activos */
+.p-menuitem-active > .p-menuitem-link {
+  background: #dbeafe !important;
+  font-weight: 600;
+  color: #1d4ed8 !important;
+}
+
+

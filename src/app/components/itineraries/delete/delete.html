@@ -1,0 +1,48 @@
+<div class="max-w-xl mx-auto p-6">
+  <p-card>
+    <ng-template pTemplate="header">
+      <h2 class="text-xl font-bold">Eliminar Itinerario</h2>
+    </ng-template>
+
+    <div *ngIf="item; else loadingTpl">
+
+      <p>¿Está seguro de que desea eliminar este itinerario?</p>
+
+      <ul class="mt-4 text-gray-700">
+        <li><strong>ID:</strong> {{ item.id }}</li>
+        <li><strong>Día:</strong> {{ item.day }}</li>
+        <li><strong>Hora:</strong> {{ item.hour }}</li>
+        <li><strong>Ruta:</strong> {{ item.route.name }}</li>
+        <li><strong>Bus:</strong> {{ item.route.bus.plate }}</li>
+      </ul>
+
+      <div class="flex justify-end gap-4 mt-6">
+        <button 
+          pButton 
+          type="button"
+          label="Cancelar"
+          icon="pi pi-times"
+          class="p-button-secondary"
+          (click)="cancel()">
+        </button>
+
+        <button 
+          pButton 
+          type="button"
+          label="Eliminar"
+          icon="pi pi-trash"
+          class="p-button-danger"
+          (click)="confirmDelete()">
+        </button>
+      </div>
+    </div>
+
+    <ng-template #loadingTpl>
+      <p>Cargando información...</p>
+    </ng-template>
+
+  </p-card>
+</div>
+
+<p-toast></p-toast>
+

@@ -1,0 +1,32 @@
+<div class="max-w-3xl mx-auto p-6">
+  <div class="bg-white rounded-lg shadow-lg p-8">
+    <h2 class="text-2xl font-bold mb-6">Editar Conductor</h2>
+
+    <form [formGroup]="form" (ngSubmit)="submit()">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <label>Nombre</label><BR>
+          <input pInputText formControlName="name" class="w-full" />
+        </div>
+        <BR>
+        <div>
+          <label>Teléfono</label><BR>
+          <input pInputText formControlName="phone" class="w-full" />
+        </div>
+        <BR>
+        <div>
+          <label>Licencia</label><BR>
+          <input pInputText formControlName="license" class="w-full" />
+        </div>
+      </div>
+      <BR>
+
+      <div class="flex justify-end mt-6 gap-4">
+        <button pButton type="button" label="Cancelar" icon="pi pi-times" (click)="cancel()" class="p-button-secondary"></button>
+        <button pButton type="submit" label="Actualizar" icon="pi pi-save"></button>
+      </div>
+    </form>
+  </div>
+</div>
+<p-toast></p-toast>
+
